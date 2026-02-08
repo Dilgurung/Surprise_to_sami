@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Valentine Letter</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-audio="Thousand.mp3">
+    <main class="page">
+      <section class="card letter">
+        <h1>My Valentine Letter</h1>
+        <p>
+          This Valentine&#39;s Day, I want you to know how deeply you mean to me.
+          You bring light to my days, calm to my worries, and warmth to my heart.
+          Loving you feels easy and true. Thank you for being my comfort, and my
+          joy. I choose you today, tomorrow, and always, with all my love. Every
+          moment with you reminds me that love can be gentle, strong, and
+          endlessly beautiful together. Love u babe.
+        </p>
+        <div class="letter-actions">
+          <button class="btn playful-btn" id="sparkleBtn">Send Sparkles ✨</button>
+          <button class="btn playful-btn" id="hugBtn">Send Hug 🤗</button>
+          <button class="btn playful-btn" id="kissBtn">Send Kiss 😘</button>
+          <a class="btn memory-btn" href="memory.html">Our Memories 📸</a>
+        </div>
+        <p class="letter-status" id="letterStatus"></p>
+      </section>
+      <div class="popup" id="hugPopup" role="dialog" aria-modal="true" aria-labelledby="hugTitle" hidden>
+        <div class="popup-card">
+          <button class="popup-close" id="hugCloseBtn" type="button" aria-label="Close popup">&times;</button>
+          <img
+            class="popup-gif"
+            src="https://media.tenor.com/oQPT1dxDIVQAAAAC/anime-hug.gif"
+            alt="Anime hug"
+            loading="eager"
+          />
+          <p class="popup-title" id="hugTitle">Sending the warmest hug just for you.</p>
+        </div>
+      </div>
+      <div class="popup" id="kissPopup" role="dialog" aria-modal="true" aria-labelledby="kissTitle" hidden>
+        <div class="popup-card">
+          <button class="popup-close" id="kissCloseBtn" type="button" aria-label="Close popup">&times;</button>
+          <img class="popup-gif" src="dil.gif" alt="Love gif" loading="eager" />
+          <p class="popup-title" id="kissTitle">A sweet kiss just landed on your heart.</p>
+        </div>
+      </div>
+      <footer class="footer footer-copy">Dil &#x1F496; Sami</footer>
+    </main>
+    <script src="letter.js"></script>
+    <script src="effects.js"></script>
+    <script src="audio.js"></script>
+  </body>
+</html>

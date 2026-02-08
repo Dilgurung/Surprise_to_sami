@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Be My Valentine?</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-audio="Sarangi.mp3">
+    <main class="page">
+      <section class="card" aria-live="polite">
+        <p class="subtitle">Hey love &#x1F48C;</p>
+        <h1>Will you be my Valentine?</h1>
+        <div class="gifs" role="presentation">
+          <img
+            src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExOTh3bTdpem85MGR3Z2txbHJqa3E5ZjUzNHJkNnVkeThscHRoOHhzMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/MDJ9IbxxvDUQM/giphy.gif"
+            alt="Dudu and Bubu hugging"
+            loading="eager"
+            id="defaultimg"
+          />
+        </div>
+        <p class="note" id="note">I made this just for you &#x2728;</p>
+        <div class="actions" id="actions">
+          <button class="btn btn-yes" id="yesBtn">Yes &#x1F496;</button>
+          <button class="btn btn-no" id="noBtn">No &#x1F494;</button>
+        </div>
+        <div class="next-action" id="nextAction" hidden>
+          <a class="btn btn-yes" id="nextBtn" href="letter.html">Next &#x2192;</a>
+        </div>
+      </section>
+      <div class="popup" id="noPopup" role="dialog" aria-modal="true" aria-labelledby="popupTitle" hidden>
+        <div class="popup-card">
+          <button class="popup-close" id="popupCloseBtn" type="button" aria-label="Close popup">&times;</button>
+          <img
+            class="popup-gif"
+            id="popupImage"
+            src="https://media.tenor.com/-DY1sCSEXqUAAAAM/sad-cat.gif"
+            alt="Sad cat"
+            loading="eager"
+          />
+          <p class="popup-title" id="popupTitle">The yes button is waiting.</p>
+          <div class="popup-actions">
+            <button class="btn btn-yes" id="popupYesBtn">Yes!!!</button>
+            <button class="btn btn-no" id="popupNoBtn">No &#x1F494;</button>
+          </div>
+        </div>
+      </div>
+      <footer class="footer">Made with all my love.</footer>
+      <footer class="footer footer-copy">Dil &#x1F496; Sami</footer>
+    </main>
+    <script src="script.js"></script>
+    <script src="effects.js"></script>
+    <script src="audio.js"></script>
+  </body>
+</html>
