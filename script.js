@@ -136,6 +136,9 @@ popupYesBtn.addEventListener("click", () => {
   const homeGif = document.getElementById(defaultImg);
   homeGif.src = yesGifUrl;
   showImage(defaultImg);
+  if (window.audioPlayer && typeof window.audioPlayer.setSource === "function") {
+    window.audioPlayer.setSource("happy.mp3");
+  }
 });
 
 popupNoBtn.addEventListener("click", () => {
